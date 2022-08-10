@@ -10,7 +10,7 @@ The release procedure for this repository is straightforward, and we tend to rel
 * Run `python -m build`. If successful, this should put a wheel and sdist into the `dist/` directory.
 * Run `python -m twine check dist/*`; address any issues.
 * If the previous command produced no issues, run `python -m twine upload dist/*`. You'll need to provide suitable username and token/password for the upload, either via environment variables or at the command-line.
-* Request an EDM build of the theme at https://github.com/enthought/enthought-sphinx-theme
+* Request an EDM build of the theme at https://github.com/enthought/buildsystem/.
 
 
 
