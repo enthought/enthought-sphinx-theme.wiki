@@ -5,6 +5,10 @@ The release procedure for this repository is straightforward, and we tend to rel
 * Tag the release with an annotated tag: e.g., `git tag -a 0.8.0 -m "Release version 0.8.0 of the Enthought Sphinx Theme"`
 * Push the tag: `git push --tags`
 * Publish the release on GitHub (https://github.com/enthought/enthought-sphinx-theme/releases)
+* At this point, the `publish-on-pypi.yml` GitHub Actions workflow should kick in and automatically publish the release to PyPI.
+
+If for some reason the GitHub Actions workflow fails, you can publish the release manually:
+
 * Create a Python 3.14 environment (either a venv or an EDM environment)
 * Install `twine` and `build` into that environment with `python -m pip install twine build`
 * Run `python -m build`. If successful, this should put a wheel and sdist into the `dist/` directory.
